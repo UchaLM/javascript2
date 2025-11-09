@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 30 – .replaceAll()</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+  <h1>Ejercicio 30 – .replaceAll()</h1>
+  <p>Censurar la palabra "tonto" en los comentarios de un blog.</p>
+
+  <div id="contenedor">
+    <button id="btnCensurar">Escribir comentario</button>
+    <h2>Comentario censurado:</h2>
+    <p id="resultado"></p>
+  </div>
+
+  <section id="teoria">
+    <h2>Teoría</h2>
+    <p><strong>¿Qué hace <code>.replaceAll()</code>?</strong><br>
+    Busca todas las apariciones de una palabra o texto dentro de una cadena y las reemplaza por otro valor.</p>
+
+    <p><strong>¿Cuál es la diferencia con <code>.replace()</code>?</strong><br>
+    <code>.replace()</code> solo reemplaza la <b>primera coincidencia</b>, mientras que <code>.replaceAll()</code> reemplaza <b>todas</b>.</p>
+
+    <p><strong>Ejemplo:</strong><br>
+    <code>"Hola tonto tonto".replaceAll("tonto", "****")</code> devuelve <b>"Hola **** ****"</b>.</p>
+  </section>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>

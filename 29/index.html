@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 29 – Mayúsculas y minúsculas</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+  <h1>Ejercicio 29 – Mayúsculas y minúsculas</h1>
+  <p>El buscador debe funcionar sin importar el uso de mayúsculas o minúsculas.</p>
+
+  <div id="contenedor">
+    <button id="btnBuscar">Buscar palabra</button>
+    <p id="mensaje"></p>
+  </div>
+
+  <section id="teoria">
+    <h2>Teoría</h2>
+    <p><strong>¿Para qué sirve <code>.toLowerCase()</code>?</strong><br>
+    Convierte todas las letras de un texto a <b>minúsculas</b>, útil para comparar cadenas sin importar cómo se escribieron.</p>
+
+    <p><strong>¿Y <code>.toUpperCase()</code>?</strong><br>
+    Convierte todas las letras a <b>mayúsculas</b>. Ambas funciones permiten hacer comparaciones de texto de manera uniforme.</p>
+
+    <p><strong>Ejemplo de uso:</strong><br>
+    <code>if (texto.toLowerCase() === "javascript")</code> verifica la igualdad sin importar cómo se escribió el texto.</p>
+  </section>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>

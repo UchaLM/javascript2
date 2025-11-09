@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 26 – .find()</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+  <h1>Ejercicio 26 – .find()</h1>
+  <p>Buscar un usuario por su ID.</p>
+
+  <div id="contenedor">
+    <button id="btnBuscar">Buscar usuario con ID 3</button>
+
+    <h2>Usuarios registrados</h2>
+    <ul id="listaUsuarios"></ul>
+
+    <h2>Resultado</h2>
+    <p id="resultado"></p>
+  </div>
+
+  <section id="teoria">
+    <h2>Teoría</h2>
+    <p><strong>¿Qué pasa si <code>.find()</code> no encuentra ningún elemento?</strong><br>
+    Devuelve <b>undefined</b>.</p>
+
+    <p><strong>¿En qué se diferencia <code>.find()</code> de <code>.filter()</code>?</strong><br>
+    <code>.find()</code> devuelve solo <b>el primer elemento</b> que cumple la condición, 
+    mientras que <code>.filter()</code> devuelve un <b>array con todos los que cumplen</b>.</p>
+  </section>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>

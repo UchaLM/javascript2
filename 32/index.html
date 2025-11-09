@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 32 – Fecha formateada</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+  <h1>Ejercicio 32 – Fecha formateada</h1>
+  <p>Calcular cuántos días faltan para un concierto.</p>
+
+  <div id="contenedor">
+    <button id="btnCalcular">Calcular días</button>
+    <h2 id="resultado"></h2>
+  </div>
+
+  <section id="teoria">
+    <h2>Teoría</h2>
+    <p><strong>¿Cómo funciona la diferencia entre fechas en JavaScript?</strong><br>
+    Al restar dos objetos <code>Date</code>, se obtiene la diferencia en <b>milisegundos</b>.</p>
+
+    <p><strong>Conversión a días:</strong><br>
+    Para obtener días, se divide la diferencia por <code>1000 * 60 * 60 * 24</code> (milisegundos por día).</p>
+
+    <p><strong>Ejemplo:</strong><br>
+    Si hoy es 19/08/2025 y el concierto es el 20/12/2025,<br>
+    el resultado será: <b>Faltan 123 días para el concierto</b>.</p>
+  </section>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>
